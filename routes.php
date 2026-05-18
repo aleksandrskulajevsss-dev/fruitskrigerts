@@ -1,31 +1,13 @@
 <?php
 
-$controller = new FruitController();
+$router->get('/', 'FruitController@index');
 
-$uri = parse_url($_SERVER['REQUEST_URI'])['path'];
+$router->get('/show', 'FruitController@show');
 
-switch ($uri) {
+$router->get('/create', 'FruitController@create');
+$router->post('/store', 'FruitController@store');
 
-    case '/':
-        $controller->index();
-        break;
+$router->get('/edit', 'FruitController@edit');
+$router->post('/update', 'FruitController@update');
 
-    case '/create':
-        $controller->create();
-        break;
-
-    case '/show':
-        $controller->show();
-        break;
-
-    case '/edit':
-        $controller->edit();
-        break;
-
-    case '/delete':
-        $controller->delete();
-        break;
-
-    default:
-        require 'views/fruits/404.php';
-}
+$router->post('/delete', 'FruitController@destroy');

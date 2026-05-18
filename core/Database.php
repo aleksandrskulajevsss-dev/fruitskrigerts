@@ -2,25 +2,28 @@
 
 class Database
 {
-    private $pdo;
+    private $connection;
+    private $statement;
 
     public function __construct()
     {
-        $this->pdo = new PDO(
-            "mysql:host=localhost;dbname=fruits;charset=utf8",
+        $this->connection = new PDO(
+            "mysql:host=localhost;dbname=fruits",
             "root",
             ""
         );
 
-        $this->pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+        $this->connection->setAttribute(
+            PDO::ATTR_ERRMODE,
+            PDO::ERRMODE_EXCEPTION
+        );
     }
 
     public function query($sql, $params = [])
     {
-        $statement = $this->pdo->prepare($sql);
+        $this->statement = $this->connection->prepare($sql);
+        $this->statement->execute($params);
 
-        $statement->execute($params);
-
-        return $statement;
+        return $this->statement;
     }
 }

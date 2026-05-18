@@ -1,20 +1,17 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <meta charset="UTF-8">
-    <title>Auglis</title>
+    <title>Fruit</title>
 </head>
 <body>
 
-<h1>Auglis</h1>
+<h1>Fruit</h1>
 
 <p>
     <?= htmlspecialchars($fruit['name']) ?>
 </p>
 
-<p>
-    <a href="/">Atpakaļ</a>
-</p>
+<a href="/">Back</a>
 
 </body>
 </html>

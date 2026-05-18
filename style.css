@@ -1,0 +1,90 @@
+body{
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+    padding: 25px;
+}
+
+nav a{
+    font-size: 22px;
+    margin-right: 40px;
+    color: #4b2c7a;
+}
+
+hr{
+    margin: 0;
+}
+
+h1{
+    font-size: 72px;
+    margin-left: 20px;
+    margin-top: 50px;
+}
+
+.search-form{
+    margin-left: 20px;
+    margin-top: 40px;
+}
+
+.search-form label{
+    font-size: 28px;
+}
+
+.search-form input{
+    width: 360px;
+    height: 35px;
+    font-size: 24px;
+}
+
+.search-form button{
+    height: 42px;
+    font-size: 22px;
+}
+
+.fruit-list{
+    margin-top: 80px;
+}
+
+.fruit-list li{
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+.fruit-row{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.fruit-name{
+    color: #4b2c7a;
+    font-size: 32px;
+}
+
+.actions{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.edit-btn{
+    text-decoration: none;
+    background: orange;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.delete-btn{
+    background: crimson;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+}
